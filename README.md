@@ -93,6 +93,7 @@
 - [ApeRAG](https://github.com/apecloud/ApeRAG) - Open-source GraphRAG and hybrid-retrieval knowledge base platform (vector, full-text, LightRAG graph, summary, and vision indexing with built-in MCP server)
 - [RAG-Anything](https://github.com/HKUDS/RAG-Anything)
 - [Awesome-LLM-RAG](https://github.com/jxzhangjhu/Awesome-LLM-RAG)
+- [gliner-neuro-symbolic-extractor](https://huggingface.co/ypipe/gliner-neuro-symbolic-extractor) - Apache-2.0 single-pass INT8 ONNX joint NER and relation extractor (Python & Java 17+) for zero-mutation Schema.org JSON-LD and GraphRAG ingestion on CPU
 
 
 ## 🔥Latest Papers
