@@ -94,6 +94,7 @@
 - [RAG-Anything](https://github.com/HKUDS/RAG-Anything)
 - [Awesome-LLM-RAG](https://github.com/jxzhangjhu/Awesome-LLM-RAG)
 - [gliner-neuro-symbolic-extractor](https://huggingface.co/ypipe/gliner-neuro-symbolic-extractor) - Apache-2.0 single-pass INT8 ONNX joint NER and relation extractor (Python & Java 17+) for zero-mutation Schema.org JSON-LD and GraphRAG ingestion on CPU
+- [StructMint B2B & RAG Automation Kit](https://github.com/stqnbapxao-source/structmint-b2b-automation-kit) - MIT-licensed TypeScript SDK, remote Streamable HTTP MCP server, and Apify actors for deterministic PDF table extraction/diffs, hybrid RapidOCR on scanned PDFs, Whisper podcast transcription to RAG chunks, and zero-PII OCR/RAG evaluation datasets.
 
 
 ## 🔥Latest Papers
