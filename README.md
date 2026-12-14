@@ -98,6 +98,7 @@
 
 - [PageVM](https://github.com/yichen11818/pagevm) - MIT-licensed pure-Rust zero-chunk, zero-vector LLM virtual memory engine and 17-tool MCP server (~7.5 MiB single binary) using a compressed FM-Index self-index (~39–42% of raw size, lossless SHA-256 export), demand-paged `mmap` structural page tables (0% severed code fences), verbatim quote verification, and MemR³ context GC.
 - [AI Web Markdown Lead Extractor](https://apify.com/epistemedeus/ai-web-markdown-lead-extractor) - Apify Actor that turns one public URL into Markdown. A run that saves no page is not charged.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - CC BY 4.0 multilingual medical knowledge graph and retrieval hub (8 live site editions + 7 gateway locales) with public `/api/search.json`, `/api/graph.json`, `/ask` NLWeb endpoint, zero-auth Streamable HTTP MCP (`https://healthvietnam.com/mcp`), and 5 `SKILL.md` clinical/nutrition skills.
 
 ## 🔥Latest Papers
 ### 🔥2026 October
