@@ -98,6 +98,7 @@
 
 - [PageVM](https://github.com/yichen11818/pagevm) - MIT-licensed pure-Rust zero-chunk, zero-vector LLM virtual memory engine and 17-tool MCP server (~7.5 MiB single binary) using a compressed FM-Index self-index (~39–42% of raw size, lossless SHA-256 export), demand-paged `mmap` structural page tables (0% severed code fences), verbatim quote verification, and MemR³ context GC.
 - [AI Web Markdown Lead Extractor](https://apify.com/epistemedeus/ai-web-markdown-lead-extractor) - Apify Actor that turns one public URL into Markdown. A run that saves no page is not charged.
+- [Knovum](https://github.com/madebyzan/knovum) - MIT-licensed local-first desktop knowledge workspace (Rust + Tauri + Vue, macOS 14+ / Windows 10+) that transcribes audio with whisper.cpp, OCRs scans with PP-OCR and embeds into an embedded LanceDB on the machine, then serves hybrid retrieval to outside agents over a loopback-only MCP server where every passage carries a citation id and a hit is flagged stale once its source file changes.
 
 ## 🔥Latest Papers
 ### 🔥2026 October
