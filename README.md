@@ -98,6 +98,7 @@
 
 - [PageVM](https://github.com/yichen11818/pagevm) - MIT-licensed pure-Rust zero-chunk, zero-vector LLM virtual memory engine and 17-tool MCP server (~7.5 MiB single binary) using a compressed FM-Index self-index (~39–42% of raw size, lossless SHA-256 export), demand-paged `mmap` structural page tables (0% severed code fences), verbatim quote verification, and MemR³ context GC.
 - [AI Web Markdown Lead Extractor](https://apify.com/epistemedeus/ai-web-markdown-lead-extractor) - Apify Actor that turns one public URL into Markdown. A run that saves no page is not charged.
+- [SynapCores](https://synapcores.com) - Self-hosted AI-native database (free Community Edition, proprietary binary; Linux, macOS, Docker) that keeps a RAG stack in one engine: embeddings and vector search in SQL (`EMBED`, `COSINE_SIMILARITY`), Cypher graph queries, local LLM generation with `GENERATE`, and permission-aware retrieval filtered in the same query.
 
 ## 🔥Latest Papers
 ### 🔥2026 October
