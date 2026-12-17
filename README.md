@@ -34,7 +34,7 @@
 <a name="2026"></a>
 |                                 |                                 |                                 |                                 |                                 |                                 |
 |---------------------------------|---------------------------------|---------------------------------|---------------------------------|---------------------------------|---------------------------------|
-| [2026.10](#2026-October) | | | | | |
+| [2026.12](#2026-December) | [2026.10](#2026-October) | | | | |
 | 2026.06       | 2026.05       | 2026.04       | [2026.03](#2026-March)        | [2026.02](#2026-February)  | [2026.01](#2026-January)   |
 
 
@@ -100,6 +100,11 @@
 - [AI Web Markdown Lead Extractor](https://apify.com/epistemedeus/ai-web-markdown-lead-extractor) - Apify Actor that turns one public URL into Markdown. A run that saves no page is not charged.
 
 ## 🔥Latest Papers
+### 🔥2026 December
+<a name="2026-December"></a>
+
+- Dec 17 [Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning](https://arxiv.org/abs/2612.05414) [\[Code\]](https://github.com/WillCaptain/Ontology-RAG)
+
 ### 🔥2026 October
 <a name="2026-October"></a>
 
