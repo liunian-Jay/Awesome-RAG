@@ -98,6 +98,7 @@
 
 - [PageVM](https://github.com/yichen11818/pagevm) - MIT-licensed pure-Rust zero-chunk, zero-vector LLM virtual memory engine and 17-tool MCP server (~7.5 MiB single binary) using a compressed FM-Index self-index (~39–42% of raw size, lossless SHA-256 export), demand-paged `mmap` structural page tables (0% severed code fences), verbatim quote verification, and MemR³ context GC.
 - [AI Web Markdown Lead Extractor](https://apify.com/epistemedeus/ai-web-markdown-lead-extractor) - Apify Actor that turns one public URL into Markdown. A run that saves no page is not charged.
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - Apache-2.0 self-hosted context plane and MCP server for coding agents (Claude Code, Codex, Cursor, Gemini CLI) combining shared memory, decision records, code indexing, and hybrid document search on ClickHouse/chDB, with automatic stale-memory detection when referenced code changes.
 
 ## 🔥Latest Papers
 ### 🔥2026 December
