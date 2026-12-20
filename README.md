@@ -439,6 +439,7 @@ $fingdings$
 ### 🥇EMNLP 2025
 
 - [ExpandR: Teaching Dense Retrievers Beyond Queries with LLM Guidance](https://arxiv.org/pdf/2502.17057) [\[Code\]](https://github.com/NEUIR/ExpandR)
+- [ESGenius: Benchmarking LLMs on Environmental, Social, and Governance (ESG) and Sustainability Knowledge](https://arxiv.org/pdf/2506.01646) [\[Code\]](https://github.com/ANGEL-NTU/ESGenius)
 
 
 
