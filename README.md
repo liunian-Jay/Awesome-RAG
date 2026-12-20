@@ -98,6 +98,7 @@
 
 - [PageVM](https://github.com/yichen11818/pagevm) - MIT-licensed pure-Rust zero-chunk, zero-vector LLM virtual memory engine and 17-tool MCP server (~7.5 MiB single binary) using a compressed FM-Index self-index (~39–42% of raw size, lossless SHA-256 export), demand-paged `mmap` structural page tables (0% severed code fences), verbatim quote verification, and MemR³ context GC.
 - [AI Web Markdown Lead Extractor](https://apify.com/epistemedeus/ai-web-markdown-lead-extractor) - Apify Actor that turns one public URL into Markdown. A run that saves no page is not charged.
+- [YouTube Transcripts API](https://apify.com/johnvc/YoutubeTranscripts) - Apify Actor that returns YouTube video, Shorts or whole-channel transcripts as timestamped JSON or plain text, ready to chunk and embed for a RAG index. Also a hosted MCP tool for agents; unofficial, pay per video.
 
 ## 🔥Latest Papers
 ### 🔥2026 December
