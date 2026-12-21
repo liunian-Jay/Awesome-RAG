@@ -104,6 +104,7 @@
 ### 🔥2026 December
 <a name="2026-December"></a>
 
+- Dec 18 [AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?](https://arxiv.org/abs/2612.30293) [\[Code\]](https://huggingface.co/datasets/sungguk/aicc-bench/tree/main/scripts) [\[Data\]](https://huggingface.co/datasets/sungguk/aicc-bench)
 - Dec 17 [Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning](https://arxiv.org/abs/2612.05414) [\[Code\]](https://github.com/WillCaptain/Ontology-RAG)
 - Dec 16 [EviLoom: Query-Time Evidence Weaving from Multimodal Memory](https://arxiv.org/abs/2612.26268) [\[Code\]](https://github.com/Danielxu0208/EviLoom)
 
