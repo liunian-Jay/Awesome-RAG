@@ -100,6 +100,7 @@
 - [AI Web Markdown Lead Extractor](https://apify.com/epistemedeus/ai-web-markdown-lead-extractor) - Apify Actor that turns one public URL into Markdown. A run that saves no page is not charged.
 - [ClickHouse Loom](https://github.com/ClickHouse/loom) - Apache-2.0 self-hosted context plane and MCP server for coding agents (Claude Code, Codex, Cursor, Gemini CLI) combining shared memory, decision records, code indexing, and hybrid document search on ClickHouse/chDB, with automatic stale-memory detection when referenced code changes.
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - CC BY 4.0 multilingual medical knowledge graph and retrieval hub (8 live site languages + 7 gateway locales) with 12-tool zero-auth Streamable HTTP MCP (`https://healthvietnam.com/mcp`), 60 clinical calculators, 52 health quiz methodologies, 134,700+ Vietnam medical facilities, `/api/search.json`, `/api/graph.json`, `/ask` NLWeb endpoint, and 5 `SKILL.md` skills.
+- [WikiVectors](https://wikivectors.com) - Hybrid full-text + vector English Wikipedia search API and Streamable HTTP MCP server (`https://wikivectors.com/mcp`) kept fresh within the hour, returning paragraph-level chunks with exact CC BY-SA 4.0 revision permalinks, cited answers (`/v1/answer`), batch claim checks, and MIT-licensed Python/JS/Go SDKs (1,000 free calls/month, no card).
 
 ## 🔥Latest Papers
 ### 🔥2026 December
